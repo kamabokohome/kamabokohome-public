@@ -874,8 +874,7 @@ video {
   blockquote {
   margin-bottom: 1.25rem;
   border-left-width: 4px;
-  --tw-border-opacity: 1;
-  border-color: rgb(209 213 219 / var(--tw-border-opacity, 1));
+  border-color: currentColor;
   padding-top: 0px;
   padding-bottom: 0px;
   padding-left: 1rem;
@@ -884,8 +883,6 @@ video {
 }
 
   blockquote:is(.dark *) {
-  --tw-border-opacity: 1;
-  border-color: rgb(107 114 128 / var(--tw-border-opacity, 1));
   --tw-text-opacity: 1;
   color: rgb(156 163 175 / var(--tw-text-opacity, 1));
 }
