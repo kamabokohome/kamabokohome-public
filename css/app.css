@@ -879,11 +879,8 @@ video {
   padding-top: 0px;
   padding-bottom: 0px;
   padding-left: 1rem;
-  font-size: 1rem;
-  line-height: 1.5rem;
-  font-style: italic;
   --tw-text-opacity: 1;
-  color: rgb(156 163 175 / var(--tw-text-opacity, 1));
+  color: rgb(107 114 128 / var(--tw-text-opacity, 1));
 }
 
   blockquote:is(.dark *) {
