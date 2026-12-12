@@ -598,17 +598,28 @@ video {
 
   html,
   body,
-  #content {
+  #content :is(nav, button, [role="button"], [aria-hidden="true"]) {
     -webkit-user-select: none;
     -moz-user-select: none;
          user-select: none;
   }
 
+  body:not(.is-home) #content,
   input,
   textarea {
     -webkit-user-select: text;
     -moz-user-select: text;
          user-select: text;
+  }
+
+  #content::selection,
+  #content *::selection {
+    background-color: rgba(var(--banner-link-rgb), 0.26);
+  }
+
+  .dark #content::selection,
+  .dark #content *::selection {
+    background-color: rgba(var(--banner-link-rgb), var(--dark-selection-opacity, 0.32));
   }
 
   /* 优先由浏览器优化断行，减少孤行/寡行 */
